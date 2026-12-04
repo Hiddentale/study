@@ -82,7 +82,7 @@
   --s5: 24px;
 
   --rule: 1px solid var(--ink);
-  --measure: 660px;
+  --measure: none;
   --index-w: 200px;
   --sheet-w: 1040px;
 }

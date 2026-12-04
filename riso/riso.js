@@ -40,8 +40,8 @@
     h1.setAttribute('data-text', h1.textContent);
     mast.appendChild(h1);
   }
-  -
-    function navGroup(title, links) {
+
+  function navGroup(title, links) {
       if (!links.length) return;
       navIn.appendChild(el('b', null, '§ ' + title));
       links.forEach(function (l) { var a = el('a', null, l.text); a.href = l.href; navIn.appendChild(a); });
