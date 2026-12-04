@@ -70,7 +70,7 @@ A complete worked section is in `example/ch1.html` — read it before writing yo
 # Rules
 
 - Write in the **source's language**; use its terminology and notation verbatim (also inside generate specs).
-- Plain 1995 HTML: `<!DOCTYPE html>`, `<meta charset="utf-8">`, headings, `<p>`, `<ol>`, `<table border="1">`, `<b>` `<i>` `<sub>` `<sup>`, entities for symbols. No CSS, no classes, no scripts except the last line of `<body>`: `<script src="../plan.js"></script>`.
+- Plain 1995 HTML: `<!DOCTYPE html>`, `<meta charset="utf-8">`, headings, `<p>`, `<ol>`, `<table border="1">`, `<b>` `<i>` `<sub>` `<sup>`, entities for symbols. No inline CSS, no classes. The only asset tags: the last lines of `<head>` are `<link rel="stylesheet" href="../riso/riso.css">` and `<link rel="stylesheet" href="../riso/riso-study.css">`; the last lines of `<body>` are `<script src="../plan.js"></script>` then `<script src="../riso/riso.js"></script>` (riso.js must come after plan.js).
 - Never copy long passages of the source into the plan; point to page and number.
 - If the source looks wrong (missing hypothesis, typo in a definition, gap in a proof) or a page is unreadable: add `&#9888;` and a short note to the affected task, and a 1-pt task to verify it. Never silently correct.
 - No dates, no schedules.

@@ -1,14 +1,5 @@
 (function () {
   'use strict';
-  var RISO_BASE = document.currentScript ? new URL('riso/', document.currentScript.src).href : null;
-  function loadRiso() {
-    if (!RISO_BASE) return;
-    ['riso.css', 'riso-study.css'].forEach(function (f) {
-      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = RISO_BASE + f; document.head.appendChild(l);
-    });
-    var s = document.createElement('script'); s.src = RISO_BASE + 'riso.js'; document.body.appendChild(s);
-  }
-
   var KEY = 'studyplan.v1';
   var SECTION_BONUS = 10, CHAPTER_BONUS = 25, FREEZE_PRICE = 30;
   var START_FREEZES = 2, MAX_FREEZES = 3, FREEZE_EVERY = 7, DAY_START_HOUR = 4;
@@ -276,7 +267,6 @@
   renderAll();
   if (page === 'map') renderMap();
   if (page === 'root') renderRoot();
-  loadRiso();
 
   window.Plan = {
     state: function () { return state; }, streak: streak, earned: earned, levelOf: levelOf,
